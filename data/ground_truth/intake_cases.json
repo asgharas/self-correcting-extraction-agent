@@ -1,0 +1,138 @@
+[
+  {
+    "id": "intake_001",
+    "difficulty": "baseline, all fields stated plainly",
+    "ground_truth": {
+      "caller_name": "Sarah Mitchell",
+      "phone_number": "555-0142",
+      "urgency": "soon",
+      "service_address": "417 Birchwood Lane",
+      "reason_for_call": "furnace making a loud banging noise",
+      "quoted_amount": null
+    },
+    "transcript_file": "data/transcripts/intake_001.txt"
+  },
+  {
+    "id": "intake_002",
+    "difficulty": "name is easy to mishear and gets spelled out by the caller",
+    "urgency_ambiguous": true,
+    "label_note": "AC not cooling but caller says 'warm but not unbearable, this week would be good'; 'soon' vs 'routine' both defensible.",
+    "ground_truth": {
+      "caller_name": "Zaid Qureshi",
+      "phone_number": "555-0188",
+      "urgency": "soon",
+      "service_address": "22 Aldergrove Court",
+      "reason_for_call": "AC unit not cooling",
+      "quoted_amount": null
+    },
+    "transcript_file": "data/transcripts/intake_002.txt"
+  },
+  {
+    "id": "intake_003",
+    "difficulty": "callback date said conversationally with no calendar anchor",
+    "ground_truth": {
+      "caller_name": "Tom Becker",
+      "phone_number": "555-0157",
+      "urgency": "routine",
+      "service_address": "9 Linden Street",
+      "reason_for_call": "annual boiler maintenance check",
+      "quoted_amount": null
+    },
+    "transcript_file": "data/transcripts/intake_003.txt"
+  },
+  {
+    "id": "intake_004",
+    "difficulty": "quoted amount corrected mid-sentence; correct value is the second one",
+    "ground_truth": {
+      "caller_name": "Dana Reyes",
+      "phone_number": "555-0199",
+      "urgency": "routine",
+      "service_address": "1130 Cypress Avenue",
+      "reason_for_call": "water heater replacement quote follow-up",
+      "quoted_amount": 1535
+    },
+    "transcript_file": "data/transcripts/intake_004.txt"
+  },
+  {
+    "id": "intake_005",
+    "difficulty": "caller interrupts and talks over the agent; fields scattered",
+    "ground_truth": {
+      "caller_name": "Priya Nair",
+      "phone_number": "555-0176",
+      "urgency": "emergency",
+      "service_address": "58 Harborview Road",
+      "reason_for_call": "burst pipe under the kitchen sink",
+      "quoted_amount": null
+    },
+    "transcript_file": "data/transcripts/intake_005.txt"
+  },
+  {
+    "id": "intake_006",
+    "difficulty": "urgent situation but caller is casual about timing (contradiction bait)",
+    "ground_truth": {
+      "caller_name": "Mike Tran",
+      "phone_number": "555-0123",
+      "urgency": "emergency",
+      "service_address": "744 Sunset Drive",
+      "reason_for_call": "water leaking through the ceiling",
+      "quoted_amount": null
+    },
+    "transcript_file": "data/transcripts/intake_006.txt"
+  },
+  {
+    "id": "intake_007",
+    "difficulty": "two phone numbers mentioned; correct one is the callback number not the office",
+    "urgency_ambiguous": true,
+    "label_note": "thermostat unresponsive but heat still running and caller says this week is fine; 'soon' vs 'routine' both defensible.",
+    "ground_truth": {
+      "caller_name": "Helen Osei",
+      "phone_number": "555-0211",
+      "urgency": "soon",
+      "service_address": "3 Maple Crescent",
+      "reason_for_call": "thermostat not responding",
+      "quoted_amount": null
+    },
+    "transcript_file": "data/transcripts/intake_007.txt"
+  },
+  {
+    "id": "intake_008",
+    "difficulty": "vague address the caller never fully gives; should be null not guessed",
+    "urgency_ambiguous": true,
+    "label_note": "duct cleaning quote with no urgency expressed; 'soon' vs 'routine' both defensible.",
+    "ground_truth": {
+      "caller_name": "Carlos Mendez",
+      "phone_number": "555-0164",
+      "urgency": "soon",
+      "service_address": null,
+      "reason_for_call": "request for a quote on duct cleaning",
+      "quoted_amount": null
+    },
+    "transcript_file": "data/transcripts/intake_008.txt"
+  },
+  {
+    "id": "intake_009",
+    "difficulty": "amount given as a range; ground truth captures the figure actually agreed",
+    "ground_truth": {
+      "caller_name": "Janet Whitfield",
+      "phone_number": "555-0150",
+      "urgency": "routine",
+      "service_address": "612 Oakmont Place",
+      "reason_for_call": "scheduling a drain inspection",
+      "quoted_amount": 280
+    },
+    "transcript_file": "data/transcripts/intake_009.txt"
+  },
+  {
+    "id": "intake_010",
+    "difficulty": "noisy speech with filler and a garbled restart; all fields recoverable",
+    "ground_truth": {
+      "caller_name": "Greg Halloran",
+      "phone_number": "555-0137",
+      "urgency": "emergency",
+      "service_address": "85 Riverside Terrace",
+      "reason_for_call": "no heat and an infant in the house",
+      "quoted_amount": null
+    },
+    "transcript_file": "data/transcripts/intake_010.txt"
+  }
+]

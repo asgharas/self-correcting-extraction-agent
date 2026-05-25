@@ -1,0 +1,8 @@
+Agent: Thanks for calling, this is Lena.
+Caller: Hi, Janet Whitfield. I'd like to schedule a drain inspection.
+Agent: Sure. We quote drain inspections between 250 and 320 depending on access.
+Caller: Okay. For a standard one with easy access, what would it be?
+Agent: For straightforward access it'd be 280.
+Caller: 280 works, let's book it. Number's 555-0150, address 612 Oakmont Place.
+Agent: Great, and timing?
+Caller: No rush, just a routine check.

@@ -1,0 +1,7 @@
+Agent: Thanks for calling Comfort Home Services, this is Ray.
+Caller: Hi Ray, it's Sarah Mitchell. My furnace has started making this loud banging noise, kind of every time it kicks on.
+Agent: Sorry to hear that. Can I get a callback number and your address?
+Caller: Sure, it's 555-0142, and I'm at 417 Birchwood Lane.
+Agent: Got it. Is this something that needs immediate attention or are you okay for a day or two?
+Caller: It's not an emergency, the heat still works, but I'd like someone out fairly soon if you can manage it this week.
+Agent: We can do that. I'll get you scheduled.

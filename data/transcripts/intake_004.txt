@@ -1,0 +1,8 @@
+Agent: Comfort Home, this is Ray.
+Caller: Hi, it's Dana Reyes. I'm following up on the water heater replacement quote from last week.
+Agent: Sure, let me pull it up. Do you remember the figure we gave you?
+Caller: Yeah it was fifteen thirty, uh, sorry, fifteen thirty-five. Thirty-five.
+Agent: Fifteen thirty-five, got it. And your callback number?
+Caller: 555-0199. Address is 1130 Cypress Avenue.
+Agent: Is this urgent?
+Caller: No no, the old one's still limping along. Just sorting out the quote for now.
